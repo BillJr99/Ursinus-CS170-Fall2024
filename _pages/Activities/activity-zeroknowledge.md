@@ -177,8 +177,8 @@ Here's my finished product, available at [https://www.billmongan.com/minizerokno
 <img style="max-width:100%;" alt="The finished hide and seek project in the Microbit Makecode" src="https://github.com/billjr99/minizeroknowledgecoinflip/raw/master/.github/makecode/blocks.png">
 </p>
 
-Here is the program for the hashing version of the Zero Knowledge Coin Flip, available at [https://replit.com/@BillJr99/ZeroKnowledgeCoinFlip](https://replit.com/@BillJr99/ZeroKnowledgeCoinFlip):
+Here is the program for the hashing version of the Zero Knowledge Coin Flip, available at [https://web.archive.org/web/20260419053809/https://replit.com/@BillJr99/ZeroKnowledgeCoinFlip](https://web.archive.org/web/20260419053809/https://replit.com/@BillJr99/ZeroKnowledgeCoinFlip):
 
 <p align="center">
-<iframe frameborder="0" width="100%" height="500px" src="https://replit.com/@BillJr99/WWVB-Decoder?embed=true"></iframe>
+<iframe frameborder="0" width="100%" height="500px" src="https://web.archive.org/web/20250707221628/https://replit.com/@BillJr99/WWVB-Decoder?embed=true"></iframe>
 </p>
