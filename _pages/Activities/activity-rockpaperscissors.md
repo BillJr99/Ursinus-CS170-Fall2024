@@ -297,7 +297,7 @@ def on_forever():
 Here's my finished product, available at [https://www.billmongan.com/rock-paper-scissors-protocol/](https://www.billmongan.com/rock-paper-scissors-protocol/):
 
 <p align="center">
-The finished hide and seek project in the Microbit Makecode (link no longer available)
+The finished hide and seek project in the Microbit Makecode
 </p>
 
 Here is the code in Python:
